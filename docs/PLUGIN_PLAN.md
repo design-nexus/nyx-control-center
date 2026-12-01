@@ -1,7 +1,7 @@
 # Plan: plugin tiles in the Control Center
 
 Status: built (2026-11-03). Depends on the shared plugin system from the Nyx Bar plan
-(`nyx-bar/docs/PLAN.md`). Desktop widgets are in `nyxos-project/nyx-desktop-widgets`.
+(`nyx-bar/docs/PLAN.md`). Desktop widgets are in `design-nexus/nyx-desktop-widgets`.
 
 ### Built, and where it differs
 
