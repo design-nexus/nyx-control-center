@@ -1,6 +1,6 @@
 # Control Center
 
-Quick settings for NyxOS and [Omarchy](https://omarchy.org): a panel on the right
+Quick settings for NyxOS: a panel on the right
 edge of the screen with your connections, sound, brightness, power mode, what's playing
 and Omarchy's own switches. It takes its colors from the desktop theme.
 
